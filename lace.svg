@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="38" viewBox="0 0 180 38">
+<g fill="none" stroke="#e9c889" stroke-width="1.15" stroke-opacity=".8">
+<path d="M0 7Q11 28 22.5 7T45 7T67.5 7T90 7T112.5 7T135 7T157.5 7T180 7"/><path d="M0 30H180M0 34H180"/>
+<path d="M0 7Q0 20 8 24M45 7Q45 20 37 24M45 7Q45 20 53 24M90 7Q90 20 82 24M90 7Q90 20 98 24M135 7Q135 20 127 24M135 7Q135 20 143 24M180 7Q180 20 172 24"/>
+</g><g fill="#f5d8ec" fill-opacity=".9" stroke="#e9c889" stroke-width=".7">
+<circle cx="22.5" cy="19" r="2"/><circle cx="67.5" cy="19" r="2"/><circle cx="112.5" cy="19" r="2"/><circle cx="157.5" cy="19" r="2"/>
+<circle cx="22.5" cy="19" r="5" fill="none"/><circle cx="67.5" cy="19" r="5" fill="none"/><circle cx="112.5" cy="19" r="5" fill="none"/><circle cx="157.5" cy="19" r="5" fill="none"/>
+</g><g fill="#e9c889"><circle cx="0" cy="36" r="1.2"/><circle cx="15" cy="36" r="1.2"/><circle cx="30" cy="36" r="1.2"/><circle cx="45" cy="36" r="1.2"/><circle cx="60" cy="36" r="1.2"/><circle cx="75" cy="36" r="1.2"/><circle cx="90" cy="36" r="1.2"/><circle cx="105" cy="36" r="1.2"/><circle cx="120" cy="36" r="1.2"/><circle cx="135" cy="36" r="1.2"/><circle cx="150" cy="36" r="1.2"/><circle cx="165" cy="36" r="1.2"/><circle cx="180" cy="36" r="1.2"/></g></svg>
