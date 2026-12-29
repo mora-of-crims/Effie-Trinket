@@ -1,6 +1,6 @@
-<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><title>ЭФФИЧКА</title>
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><title>Эффичка</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#170d20">
+<meta name="theme-color" content="#57354c">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <style>
 :root{--bg:#170d20;--p:#ff4bd2;--v:#9856df;--g:#f2c15e;--sc:#e5b7ef;--t:#fff1fb;--hb:1px solid #ff4bd266;--c1:#2c1537;--c2:#170d20;--ub:#ff35cb;--ub2:#8544dc;--ubr:#ff8be0;--ab:#51245e;--ab2:#281536;--abr:#d98ce9;--hd:#2b1637;--hd2:#170d20;--ac:#ef49c7;--inbg:#24142e;--intx:#fff1fb;--ph:#c3a0ce;--bi:#fff1fb;--bon:#fff;--dlg:#21142b}
@@ -108,10 +108,48 @@ button,input,textarea,select,dialog{outline:none}
 .du{display:block;font-size:11px;opacity:.75;margin-top:5px;line-height:1}
 .tx{width:34px;height:34px;border-radius:10px;border:1px solid #fff3;background:none;color:inherit;display:flex;align-items:center;justify-content:center;flex:none}.tx svg{width:18px;height:18px}.tx.on{background:#ffffff26}
 .vt{display:none;margin-top:8px;padding-top:8px;border-top:1px solid #fff3}.vt.show{display:block}
-</style></head><body>
+/* Effie couture: lace, flowers, warm gold and orchid glass */
+html,body{font-family:"Palatino Linotype","Book Antiqua",Georgia,serif}
+header{position:relative;isolation:isolate;padding:11px 12px 24px;background:linear-gradient(135deg,#32183b,#1c1028 62%,#382040);border-bottom:1px solid #d8b879;box-shadow:0 5px 18px #09020db0}
+header>*{position:relative;z-index:1}
+header::after{content:"";position:absolute;z-index:0;left:0;right:0;bottom:-1px;height:21px;background:url("lace.svg") repeat-x left bottom/180px 38px;pointer-events:none}
+header img{width:48px;height:48px;border:2px solid #e9c889;border-radius:17px 17px 21px 21px;box-shadow:0 0 0 3px #e9c88938,0 3px 12px #100614;image-rendering:auto}
+h1{font-family:"Palatino Linotype",Georgia,serif;font-style:italic;font-size:23px;letter-spacing:1.5px;color:#fff5e4;text-shadow:0 1px 0 #8b4b76,0 0 12px #e67acb}
+#st{color:#f0cd87;text-shadow:0 0 7px #d9a75d}
+.ic{border:1px solid #d8b87988;background:#f6e6ff12;color:#fff0df;border-radius:15px;box-shadow:inset 0 0 10px #e8b5e512}
+#log{background-color:#170d20;background-image:linear-gradient(160deg,#351b3ae8,#170d20ed),url("floral-tile.svg");background-repeat:no-repeat,repeat;background-size:100% 100%,240px 240px}
+.a .m{position:relative;padding-right:39px;background-image:url("rose-corner.svg"),linear-gradient(145deg,#62366a,#2b1838);background-repeat:no-repeat,no-repeat;background-position:right 7px top 7px,center;background-size:27px 27px,100% 100%;border:1px solid #e2bf84;border-radius:19px 19px 19px 6px;box-shadow:0 3px 13px #09020d85,inset 0 0 0 2px #f5daee12}
+.u .m{border:1px solid #ff9fe7;box-shadow:0 3px 15px #f436c33a,inset 0 0 0 1px #fff3;background-image:linear-gradient(135deg,#ff35cb,#9a4de3);}
+form{position:relative;isolation:isolate;padding-top:22px;background:linear-gradient(180deg,#291633,#170d20);border-top:1px solid #d8b87966}
+form::before{content:"";position:absolute;z-index:0;left:0;right:0;top:0;height:17px;background:url("lace.svg") repeat-x left top/180px 38px;opacity:.75;pointer-events:none}
+form>*{position:relative;z-index:1}
+.bar{border:1px solid #d8b879;background:linear-gradient(145deg,#281633,#1c1126);box-shadow:inset 0 0 14px #eaa9d30b,0 2px 9px #09020d55}
+.bar button{color:#f5d8ec}
+#send{background:linear-gradient(145deg,#f15acb,#9b58dc);border:1px solid #f3d99b;color:#fff8f1;box-shadow:0 0 13px #d441b94c}
+#jump{background:linear-gradient(145deg,#f15acb,#9b58dc);border:1px solid #f3d99b;color:#fff8f1}
+dialog{border:2px solid #d8b879;background:linear-gradient(145deg,#281633,#1c1126);box-shadow:0 12px 42px #09020d99}
+.tail-actions button.suggestion{background:linear-gradient(145deg,#582d62,#2d193b);border-color:#e3c18c;box-shadow:0 2px 8px #08020c66}
+.tail-actions button.suggestion:hover{background:linear-gradient(145deg,#744079,#432151)}
+.tail-actions button.continue{background:linear-gradient(135deg,#f4d582,#e7ae64);border-color:#fff0ca;color:#34203a}
+/* Readable chat typography */
+html,body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.m{font-family:inherit;font-size:16px;line-height:1.5}
+/* A brighter Capitol palette, distinct from Mettaton's neon-dark chat */
+:root{--bg:#efe4e7;--p:#b94f86;--v:#84528f;--g:#b99756;--sc:#f0d6a6;--t:#493441;--hb:1px solid #d5b56f;--c1:#f8eff3;--c2:#e9dfe9;--ub:#ff35cb;--ub2:#8745dc;--ubr:#ffb2ea;--ab:#fff9f1;--ab2:#e9dcea;--abr:#c8a0b7;--hd:#57354c;--hd2:#3a263b;--ac:#b94888;--inbg:#fff8f1;--intx:#493441;--ph:#9d8797;--bi:#6a4a61;--bon:#fff;--dlg:#fbf1ec}
+header{background:linear-gradient(135deg,#604054,#432b45 62%,#70445e);border-bottom-color:#d7b76f}
+h1{color:#fff3d6;text-shadow:0 1px 0 #5e3150,0 0 12px #edb7d4}
+#log{background-color:#f4eaf0;background-image:linear-gradient(160deg,#f8eff3d9,#eee5eed9),url("floral-tile.svg")}
+.a .m{background-image:url("rose-corner.svg"),linear-gradient(145deg,#fff9f1,#eaddea);border-color:#c9a779;color:#493441;box-shadow:0 3px 13px #53364620,inset 0 0 0 2px #fff9}
+.u .m{background-image:linear-gradient(135deg,#ff35cb,#8745dc);border-color:#ffb2ea;color:#fff;box-shadow:0 3px 15px #a32d8838,inset 0 0 0 1px #fff4}
+form{background:linear-gradient(180deg,#f5eaf0,#eaddE7);border-top-color:#d5b56f}
+.bar{background:linear-gradient(145deg,#fffaf4,#f1e7ef);border-color:#c6a76c}
+.bar button{color:#63435d}
+#send{background:linear-gradient(145deg,#ff35cb,#8745dc);border-color:#f1d49a;color:#fff;box-shadow:0 0 12px #bd3e8d38}
+#jump{background:linear-gradient(145deg,#ff35cb,#8745dc);border-color:#f1d49a;color:#fff}
+dialog{background:linear-gradient(145deg,#fff9f1,#eee3ed);color:#493441;border-color:#c6a76c}</style></head><body>
 <script src="config.js"></script>
 <script src="push.js"></script>
-<header><img src="avatar.png" alt=""><div class="ti"><h1>ЭФФИЧКА</h1><span id="st">в сети</span></div><button class="ic" id="sbt" aria-label="Поиск"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><button class="ic" id="gear" aria-label="Настройки"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></button></header>
+<header><img src="avatar.png" alt=""><div class="ti"><h1>Эффичка</h1><span id="st">в сети</span></div><button class="ic" id="sbt" aria-label="Поиск"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><button class="ic" id="gear" aria-label="Настройки"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></button></header>
 <div id="sb"><input id="sq" placeholder="Поиск по переписке…"><span id="sinfo" aria-live="polite"></span><button id="sclose" type="button" aria-label="Закрыть поиск"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button><button id="navmatch" type="button" aria-label="Предыдущее совпадение"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></svg></button></div>
 <div id="log"></div><button id="jump" type="button" aria-label="В конец переписки"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
 <div id="pv"></div>
@@ -119,7 +157,7 @@ button,input,textarea,select,dialog{outline:none}
 <dialog id="ed"><h2>Изменить сообщение</h2><textarea id="edt" rows="5"></textarea><div class="row"><button class="ok" id="eds">Сохранить</button><button id="edc">Отмена</button></div></dialog>
 <dialog id="set"><h2>Настройки</h2>
 <label>Как тебя зовут?</label><input id="name" placeholder="Глэм">
-<label>Досье: что Эффичка должна помнить о тебе всегда</label><textarea id="mem" rows="5" placeholder="Вкусы, работа, планы, привычки…"></textarea>
+<label>Досье: что Эффи должна помнить о тебе всегда</label><textarea id="mem" rows="5" placeholder="Вкусы, работа, планы, привычки…"></textarea>
 
 <label style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="vr"> Отвечать голосом на мои голосовые</label>
 <label>PIN-код на вход, 4 цифры (пусто = без пароля)</label><input id="pin" type="password" inputmode="numeric" maxlength="4" autocomplete="off">
